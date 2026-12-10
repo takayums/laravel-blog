@@ -27,26 +27,18 @@
 
         {{-- notification & new post end --}}
         <div class="flex items-center gap-3">
-            <div class="relative p-2 border-3 border-black">
+            <div class="relative p-2 border-2 border-black shadow-cs-lg">
                 <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5"
                     stroke="currentColor" class="size-4">
                     <path stroke-linecap="round" stroke-linejoin="round"
                         d="M14.857 17.082a23.848 23.848 0 0 0 5.454-1.31A8.967 8.967 0 0 1 18 9.75V9A6 6 0 0 0 6 9v.75a8.967 8.967 0 0 1-2.312 6.022c1.733.64 3.56 1.085 5.455 1.31m5.714 0a24.255 24.255 0 0 1-5.714 0m5.714 0a3 3 0 1 1-5.714 0" />
                 </svg>
                 <spa
-                    class="border-2 font-bold font-archivo border-black text-[9px] absolute text-white size-4 flex items-center justify-center bg-red-500 -top-1.5 -right-1.5">
+                    class="border-2 font-bold font-space border-black text-[9px] absolute text-white size-4 flex items-center justify-center bg-red-500 -top-1.5 -right-1.5 shadow-cs-sm">
                     3</spa>
             </div>
-            <x-button href="/login">
-                <div class="text-sm font-bold text-black">
-                    <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5"
-                        stroke="currentColor" class="size-5">
-                        <path stroke-linecap="round" stroke-linejoin="round" d="M12 4.5v15m7.5-7.5h-15" />
-                    </svg>
-                </div>
-                <span>New Post</span>
-            </x-button>
-            <div class="size-8 flex items-center justify-center font-bold text-xs border-3 border-black bg-yellow-400">
+            <div
+                class="p-2 flex items-center shadow-cs-lg justify-center font-bold text-xs border-2 border-black bg-yellow-400">
                 <span>TB</span>
             </div>
         </div>

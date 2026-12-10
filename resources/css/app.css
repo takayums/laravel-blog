@@ -1,9 +1,80 @@
 @import "tailwindcss";
 
+@import url("https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=JetBrains+Mono:ital,wght@0,100..800;1,100..800&family=Space+Grotesk:wght@300..700&display=swap");
+
 @source '../../vendor/laravel/framework/src/Illuminate/Pagination/resources/views/*.blade.php';
 @source '../../storage/framework/views/*.php';
 
 @theme {
-    --font-archivo: "Archivo", sans-serif;
-    --font-mono: "Space Mono", sans-serif;
+    --font-space: "Space Grotesk", sans-serif;
+    --font-inter: "Inter", sans-serif;
+    --font-jetbrains: "JetBrains Mono", sans-serif;
+    --color-primary: #f5b800;
+    --color-primary-hover: #eab308;
+    --color-secondary: #4b5563;
+    --color-background: #f9f9f9;
+    --color-third: #1f2937;
+    --color-success: #16a34a;
+    --color-warning: #d97706;
+    --color-error: #dc2626;
+}
+
+/* Font Type */
+@utility heading-display {
+    font-family: var(--font-space);
+    font-size: 1.75rem;
+    line-height: 36px;
+    letter-spacing: -0.03em;
+    font-weight: 800;
+}
+@utility heading-lg {
+    font-family: var(--font-space);
+    font-size: 1.375rem;
+    line-height: 28px;
+    letter-spacing: -0.02em;
+    font-weight: 700;
+}
+@utility headline-md {
+    font-family: var(--font-space);
+    font-size: 1.125rem;
+    line-height: 24px;
+    letter-spacing: -0.015em;
+    font-weight: 700;
+}
+@utility headline-sm {
+    font-family: var(--font-space);
+    font-size: 1rem;
+    line-height: 22px;
+    letter-spacing: -0.01em;
+    font-weight: 700;
+}
+@utility body-lg {
+    font-family: var(--font-inter);
+    font-size: 1;
+    line-height: 24px;
+    font-weight: 400;
+}
+@utility body-md {
+    font-family: var(--font-inter);
+    font-size: 0.75rem;
+    line-height: 22px;
+    font-weight: 400;
+}
+@utility label-code {
+    font-family: var(--font-jetbrains);
+    font-size: 0.813;
+    line-height: 20px;
+    font-weight: 500;
+}
+@utility shadow-cs-xl {
+    box-shadow: 6px 6px 0 0 #000;
+}
+@utility shadow-cs-lg {
+    box-shadow: 4px 4px 0 0 #000;
+}
+@utility shadow-cs-md {
+    box-shadow: 3px 3px 0 0 #000;
+}
+@utility shadow-cs-sm {
+    box-shadow: 2px 2px 0 0 #000;
 }

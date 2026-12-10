@@ -40,26 +40,26 @@ class PostController extends Controller
     public function store(Request $request)
     {
         // validate form
-        $validated = $request->validate([
-            'image' => ['required'],
+        $request->validate([
             'title' => ['required'],
+            'excerpt' => ['required'],
+            'image' => ['required'],
             'content' => ['required'],
-
         ]);
-
-        // save image file
-        $image = $request->file('image');
-        $image->storeAs('posts', $image->hashName(), 'public');
-
-        // Create posts
-        Post::create([
-            'image' => $image->hashName(),
-            'title' => $request->title,
-            'content' => $request->content,
-        ]);
+        //
+        // // save image file
+        // $image = $request->file('image');
+        // $image->storeAs('posts', $image->hashName(), 'public');
+        //
+        // // Create posts
+        // Post::create([
+        //     'image' => $image->hashName(),
+        //     'title' => $request->title,
+        //     'content' => $request->content,
+        // ]);
 
         // redirect to index
-        return redirect()->route('posts.index')->with(['success' => 'Data berhasil di buat']);
+        // return redirect()->route('posts.index')->with(['success' => 'Data berhasil di buat']);
     }
 
     /*
@@ -104,7 +104,6 @@ class PostController extends Controller
 
         // check if image is uploaded
         if ($request->hasFile('image')) {
-
             // save image file
             $image = $request->file('image');
             $image->storeAs('posts', $image->hashName(), 'public');
@@ -148,6 +147,4 @@ class PostController extends Controller
         // redirect to index page
         return redirect()->route('posts.index')->with(['success' => 'Data Berhasil Dihapus!']);
     }
-
-
 }
