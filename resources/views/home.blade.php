@@ -1,4 +1,6 @@
-<x-layout>
+@extends('layouts.layout')
+
+@section('content')
     <section id="home" class="py-10">
         <div class="space-y-4 mx-auto container px-4 sm:px-8">
 
@@ -24,7 +26,7 @@
                 </div>
                 <div>
                     <input type="text" name="search" value="" placeholder="Search posts"
-                        class="w-full pl-10 border-2 font-inter text-sm border-black px-4 shadow-cs-md py-3 outline-none">
+                        class="w-full pl-10 border-2 font-inter text-sm md:text-base border-black px-4 shadow-cs-md py-3 outline-none">
                 </div>
             </div>
             {{-- category list end --}}
@@ -38,4 +40,4 @@
             {{-- post list end --}}
         </div>
     </section>
-</x-layout>
+@endsection

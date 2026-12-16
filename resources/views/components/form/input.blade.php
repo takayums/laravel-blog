@@ -5,7 +5,7 @@
     @endif
     <input type="{{ $type }}" name="{{ $name }}" value="{{ old($name, $attributes->get('value')) }}"
         placeholder="{{ $placeholder }}"
-        {{ $attributes->merge(['class' => 'px-3 py-2 border-2 focus:ring-2 focus:ring-offset-2']) }}>
+        {{ $attributes->merge(['class' => 'w-full px-3 py-2 border-2 focus:ring-2 focus:ring-offset-2']) }}>
 
     @if ($hint)
         <p class="text-sm text-gray-500">

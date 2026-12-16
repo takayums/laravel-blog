@@ -11,10 +11,15 @@ class Button extends Component
     /**
      * Create a new component instance.
      */
-    public function __construct()
-    {
-        //
-    }
+    public function __construct(
+        public string $variant = 'primary',
+        public string $size = 'md',
+        public string $width = 'auto',
+        public string $type = 'button',
+        public ?string $icon = null,
+        public string $iconPosition = 'left',
+        public bool $disabled = false
+    ) {}
 
     /**
      * Get the view / contents that represent the component.
